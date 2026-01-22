@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://kit.fontawesome.com/f811d873c9.js" crossorigin="anonymous"></script>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      font-family:'Times New Roman', Times, serif
+    }
+    #nav{
+      background-color: aqua;
+      font-size: 50px;
+      text-align: center;
+      text-transform: capitalize;
+    }
+    .outer{
+      background-color: blueviolet;
+      height:200px;
+      width:200px;
+      text-align: center;;
+    }
+    .inner{
+      background-color: aquamarine;
+      height:150px;
+      width:150px;
+      margin:10px 10px 10px 20px;
+    }
+    .outer p{
+      font-size: 25px;
+    }
+    .inner p{
+      font-size: 10px;
+    }
+    .inner i{
+      font-size:30px;
+    }
+  </style>
+</head>
+<body>
+  <div id="nav">
+    <p>Navigation bar</p>
+  </div>
+  <div class="outer">
+    <p>Outer div</p>
+    <div class="inner">
+      <p>inner div</p>
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-github"></i>
+    </div>
+  </div>
+</body>
+</html>

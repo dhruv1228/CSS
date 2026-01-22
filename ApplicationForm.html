@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application</title>
+  <style>
+    body{
+      background-color: rgb(162, 163, 162);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    *{
+      margin:0;
+      padding:0;
+    }
+    .container{
+      height: 80vh;
+      width: 600px;
+      margin-top:60px;
+      padding:20px;
+      background-color: rgb(202, 250, 202);
+      border: 2px solid white;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .content{
+      height: 60%;
+      width:95%;
+      margin-top:50px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content: space-evenly;
+      align-items: start;
+    }
+    .subdiv{
+      height:60px;
+      width:270px;
+      padding:5px;
+    }
+    .addressdiv{
+      height:60px;
+      width: 96%;
+    }
+    input{
+      height:40px;
+      width:250px;
+      font-weight: 500;
+      font-size: 12px;;
+    }
+    select{
+      height:40px;
+      width:250px;
+    }
+    #addressid{
+      width:530px;
+    }
+    button{
+      margin-top: 30px;
+      height: 40px;
+      width:200px;
+      font-size: 15px;
+      background-color: rgb(120, 240, 120);
+      border: none;
+      transition:all 0.1s ease-in-out;
+      position:relative;
+      left:160px;
+
+    }
+    button:hover{
+      border: 1px solid black;
+      height:42px;
+      width:202px;
+    }
+    button:active{
+      border: 1px solid black;
+      height:40px;
+      width:200px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Job Application</h1>
+    <div class="content">
+      <div class="subdiv">
+        <label for="name">First name</label>
+        <input type="text" placeholder="Enter your first name"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">Last name</label>
+        <input type="text" placeholder="Enter your last name"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">Email</label>
+        <input type="email" placeholder="Enter your email"/>
+      </div>
+      <div class="subdiv">
+        <label for="role">Job role</label>
+        <select>
+            <option value="">Select job role</option>
+            <option value="frontend">Frontend Developer</option>
+            <option value="backend">Backend Developer</option>
+            <option value="fullstack">Fullstack Developer</option>
+            <option value="devops">DevOps Engineer</option>
+        </select>
+      </div>
+      <div class="addressdiv">
+        <label for="Address">Address</label>
+        <input id="addressid" type="text" placeholder="Enter your address"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">City</label>
+        <input type="text" placeholder="Enter your city"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">Pincode</label>
+        <input type="text" placeholder="Enter your pincode"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">Date</label>
+        <input type="date"/>
+      </div>
+      <div class="subdiv">
+        <label for="name">Upload CV</label>
+        <input type="file"/>
+      </div>
+      </div>
+      <button>Submit</button>
+    </div>
+    
+    
+  </div>
+</body>
+</html>

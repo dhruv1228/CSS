@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .btn{
+      height: 50px;
+      width: 100px;
+      margin: 100px;
+      background-color: azure;
+      border: none;
+      transition-property: all;
+      transition-duration:0.1s;
+    }
+    .btn:hover{
+      background-color: beige;
+      height: 53px;
+      width: 103px;
+      border: 1px solid black;
+    }
+    .btn:active{
+      height: 50px;
+      width: 100px;
+      background-color: aqua;
+    }
+    .container{
+      height: 100px;
+      width: 100px;
+      background-color: aquamarine;
+      display:inline-block;
+      margin: 20px;
+      border:2px solid black;
+      transition: all 1s ease-in;
+    }
+    .container2{
+      height: 100px;
+      width: 100px;
+      background-color: rgb(117, 188, 124);
+      display: inline-block;
+      border: 2px solid black;
+      transition:all 2s ease-in;
+    }
+    .container:hover{
+      transform: rotate(50deg);
+    }
+    .container2:hover{
+      transform: scale(2);
+    }
+    .container3{
+      height: 100px;
+      width: 100px;
+      background-color: aquamarine;
+      margin: 20px;
+      position: relative;
+      left:10px;
+      border:2px solid black;
+      animation: ghummakkad 2s ease-in-out 2s infinite alternate;
+    }
+    @keyframes ghummakkad {
+      0%{left:10px;}
+      50%{left:40px;}
+      100%{left:200px;}
+    }
+  </style>
+</head>
+<body>
+  <button class="btn">Click me</button>
+  <div class="container">Box</div>
+  <div class="container2">Box</div>
+  <div class="container3">Box</div>
+</body>
+</html>
